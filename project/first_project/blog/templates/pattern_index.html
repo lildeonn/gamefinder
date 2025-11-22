@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameFinder</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'blog/styles.css' %}">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="{% static 'blog/joystick.png' %}" alt="Steam Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Магазин</a></li>
+                <li><a href="#">Сообщество</a></li>
+                <li><a href="#">Информация</a></li>
+                <li><a href="#">Поддержка</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <a href="#" class="button">Войти</a>
+            <a href="#" class="button">Регистрация</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-background">
+            <img src="{% static 'blog/panorama.jpg' %}" alt="Панорама">
+        </div>
+        <div class="hero-content">
+            <h1>Скидка до 50%!</h1>
+            <p>Склик, демоверсия и многое другое до 21:00 по Москве</p>
+        </div>
+    </section>
+
+    <section class="popular">
+        <h2>Популярное и рекомендуемое</h2>
+        <div class="game-slider">
+            <div class="game-card">
+                <img src="{% static 'blog/big-placeholder.png' %}">
+                <h3>{% block NameStart %}{% endblock %}</h3>
+                <p>{% block NameAvailableStart %}{% endblock %}</p>
+                <p>{% block NamePriceStart %}{% endblock %} руб</p>
+            </div>
+            <div class="game-card">
+                <img src="{% static 'blog/big-placeholder.png' %}">
+                <h3></h3>
+                <p></p>
+                <p>руб</p>
+            </div>
+            <!-- Добавьте больше карточек игр по аналогии -->
+        </div>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <!-- Добавьте больше точек по аналогии -->
+        </div>
+        <div class="slider-controls">
+            <button class="prev"><</button>
+            <button class="next">></button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2023 GameFinder. Все права защищены.</p>
+    </footer>
+
+    <script src="{% static 'blog/slider.js' %}"></script>
+</body>
+</html>
